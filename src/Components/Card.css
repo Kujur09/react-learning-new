@@ -1,0 +1,84 @@
+.card-container{
+    border: 2px solid rgb(15, 11, 11);
+    border-radius: 10px;
+    width: 16rem;
+    height: 19rem;
+    background-color: #fff;
+    padding: 10px;
+}
+.logo{
+    /* border: 2px solid red; */
+    display: flex;    
+    justify-content: space-between;
+    justify-items: center;
+    margin: 10px 0px;
+
+}
+
+.logo img{
+    width: 30px;
+    border-radius: 50%;
+    background-color: #222;
+}
+
+.save {
+    display: flex;
+    align-items: center;
+}
+
+.save img{
+    width: 20px;
+}
+
+.mid-content{
+    /* border: 2px solid red; */
+    height: 7rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.mid-content .days{
+    font-size:x-small;
+}
+
+/* .button{
+    display: flex;
+    justify-content: space-between;
+
+} */
+
+.button button{
+    border: none;
+    padding: 4px 8px;
+    border-radius: 10px;
+    margin-right:10px;
+}
+
+.lower-content{
+    margin-top: 3rem;
+    border-top: 1px solid rgb(112, 109, 109);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.salary{
+    margin-top: 10px;
+}
+
+.location{
+    font-size: x-small;
+    margin-top: 10px;
+}
+
+.apply-btn{
+    padding: 6px 18px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    align-items: center;
+    font-weight: bold;
+}
