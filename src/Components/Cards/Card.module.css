@@ -1,10 +1,16 @@
-.card-container{
-    border: 2px solid rgb(15, 11, 11);
+.card_container{
+    border: 2px solid rgb(141, 139, 139);
     border-radius: 10px;
     width: 16rem;
     height: 19rem;
     background-color: #fff;
     padding: 10px;
+}
+
+.btn{
+    margin-top: 10px;
+    padding: 2px 6px;
+    background-color: rgb(221, 219, 219);
 }
 .logo{
     /* border: 2px solid red; */
@@ -38,7 +44,7 @@
     justify-content: space-around;
 }
 
-.mid-content .days{
+.mid_content .days{
     font-size:x-small;
 }
 
@@ -55,7 +61,7 @@
     margin-right:10px;
 }
 
-.lower-content{
+.lower_content{
     margin-top: 3rem;
     border-top: 1px solid rgb(112, 109, 109);
     display: flex;
@@ -72,7 +78,7 @@
     margin-top: 10px;
 }
 
-.apply-btn{
+.apply_btn{
     padding: 6px 18px;
     background-color: #333;
     color: white;
@@ -81,4 +87,13 @@
     letter-spacing: 1px;
     align-items: center;
     font-weight: bold;
+    cursor: pointer;
+    transition: all 1s;
+}
+
+.apply-btn:hover{
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    
 }

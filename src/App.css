@@ -1,15 +1,15 @@
 
 
-.app{
+/* .app{
   margin: 20px auto;
   
   background-color: #333;
-  width: 100vw;
-  height: 100vh;
+  min-width: 100vw;
+  min-height: 100vh;
   padding: 20px 70px;
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
   justify-content:flex-start;
   
-}
+} */
